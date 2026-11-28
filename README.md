@@ -137,10 +137,14 @@ while(player):
         print("Ahhhhh!!!!\nYou fell in pit.\nAnd your score is: ",score,"\n")
         break
 ```
+<img width="1211" height="679" alt="439499566-74590332-6d8c-4623-92f1-08397aa1e854" src="https://github.com/user-attachments/assets/2fe1d758-8bd8-4a5f-9ba0-184bdc2d882b" />
+<img width="604" height="418" alt="277158798-4be5bf06-79fa-4fa0-9334-38a33f06060b" src="https://github.com/user-attachments/assets/a8eb2372-a9fc-4c00-a9c5-43c081e374a0" />
+
 <h1>Sample Input and Output:</h1>
 <hr>
 
-![image](https://github.com/natsaravanan/19AI405FUNDAMENTALSOFARTIFICIALINTELLIGENCE/assets/87870499/8696111a-a4a7-47cb-ba4b-43a4ef88573f)
-![image](https://github.com/natsaravanan/19AI405FUNDAMENTALSOFARTIFICIALINTELLIGENCE/assets/87870499/4be5bf06-79fa-4fa0-9334-38a33f06060b)
+<img width="640" height="612" alt="277158772-8696111a-a4a7-47cb-ba4b-43a4ef88573f" src="https://github.com/user-attachments/assets/65b8c347-15ce-45eb-b3b4-6ea4688777f3" />
+
+
 ## RESULT:
 Thus the program to solve  Wumpus World Problem using Python demonstrating Inferences from Propositional Logic has been executed succesfully.
