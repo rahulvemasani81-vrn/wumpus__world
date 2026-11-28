@@ -1,6 +1,6 @@
     <h1>ExpNo 9: Solve Wumpus World Problem using Python demonstrating Inferences from Propositional Logic</h1> 
-<h3>Name: MOHAMED MUSTAFA HUSSAIN</h3>
-<h3>Register Number/Staff Id: 212224240091 </h3>
+<h3>Name: rahul</h3>
+<h3>Register Number/Staff Id: 212225230294 </h3>
 <H3>Aim:</H3>
 <p>
     To solve  Wumpus World Problem using Python demonstrating Inferences from Propositional Logic
